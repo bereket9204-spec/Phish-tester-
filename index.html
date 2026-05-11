@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pish Tester | Stay Safe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="glass-container">
+  <div class="safety-header">
+    <div class="shield-icon">🛡️</div>
+    <h1>Breathe. You're safe now.</h1>
+    <p>Let's check that message together. Our AI is scanning for tricks so you don't have to worry.</p>
+  </div>
+
+  <div class="input-area">
+    <textarea id="userInput" placeholder="Paste the suspicious message or link here..."></textarea>
+    <button id="analyzeBtn">Scan for Security</button>
+  </div>
+
+  <div id="resultContainer" class="hidden">
+    <div class="result-card">
+      <h3>🛡️ Safety Analysis:</h3>
+      <div id="aiResponse"></div>
+    </div>
+  </div>
+  
+  <div class="help-links">
+    <p>Think you already clicked? <a href="#" id="showHelp">Click here for next steps</a></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
